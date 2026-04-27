@@ -1,0 +1,25 @@
+# Конфигурационный файл PAM для /etc/pam.d/other
+# Разработчик: ООО "НАЙС СОФТ ГРУПП"
+# ИНН: 5024245440
+# Email: niceos@ncsgp.ru
+# Лицензия: ООО "НАЙС СОФТ ГРУПП" — все права защищены
+
+# Начало конфигурации /etc/pam.d/other
+
+# Аутентификация: вывод предупреждения и отказ в доступе
+auth        required        pam_warn.so
+auth        required        pam_deny.so
+
+# Управление учетной записью: вывод предупреждения и отказ в доступе
+account     required        pam_warn.so
+account     required        pam_deny.so
+
+# Управление паролями: вывод предупреждения и отказ в доступе
+password    required        pam_warn.so
+password    required        pam_deny.so
+
+# Управление сессиями: вывод предупреждения и отказ в доступе
+session     required        pam_warn.so
+session     required        pam_deny.so
+
+# Конец конфигурации /etc/pam.d/other

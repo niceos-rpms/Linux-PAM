@@ -1,0 +1,74 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "Linux-PAM",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.7.0-2",
+        "old": "1.7.0-2"
+      },
+      "name": {
+        "changed": false,
+        "new": "Linux-PAM",
+        "old": "Linux-PAM"
+      },
+      "release": {
+        "changed": false,
+        "new": "2",
+        "old": "2"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.7.0",
+        "old": "1.7.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 12,
+      "old_total": 12,
+      "removed": [],
+      "unchanged": [
+        "0001-faillock-add-support-to-print-login-failures.patch",
+        "Linux-PAM-1.7.0.tar.xz",
+        "default-faillock.conf",
+        "macros.pam",
+        "other",
+        "pamtmp.conf",
+        "runuser-l.pamd",
+        "runuser.pamd",
+        "system-account",
+        "system-auth",
+        "system-password",
+        "system-session"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9",
+      "exists_in_core": true,
+      "new_sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9",
+      "old_lock_sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9"
+    },
+    "spec_file": "Linux-PAM.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "Linux-PAM",
+  "run_id": "20260427T175349Z"
+}

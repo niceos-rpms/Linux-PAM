@@ -1,0 +1,239 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:linux-pam:linux-pam:*:*:*:*:*:*:*:*",
+      "reason": "github linux-pam/linux-pam"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "pam",
+      "pam(x86-64)",
+      "pam-devel"
+    ],
+    "Requires": [
+      "Linux-PAM = 1.7.0-2",
+      "gdbm",
+      "libpwquality(x86-64)",
+      "libselinux",
+      "systemd-pam"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/Linux-PAM@1.7.0-2"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7fdd7a14f5b9812f9e29a2dff058b766fb0245d4249dedcb0840852c98f8bd2c",
+  "metadata_format": 2,
+  "package_dir": "Linux-PAM",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/Linux-PAM.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Linux-PAM-1.7.0.tar.xz",
+        "gost12": "a93045fcc4b457de0bfd5a1039caf5647318dc45c5bc3721706499faf8d4d78e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Linux-PAM-1.7.0.tar.xz",
+        "remote_url": "https://github.com/linux-pam/linux-pam/releases/download/v1.7.0/Linux-PAM-1.7.0.tar.xz",
+        "sha256": "57dcd7a6b966ecd5bbd95e1d11173734691e16b68692fa59661cdae9b13b1697",
+        "size": 507824,
+        "token": "https://github.com/linux-pam/linux-pam/releases/download/v1.7.0/Linux-PAM-1.7.0.tar.xz",
+        "wanted": "Linux-PAM-1.7.0.tar.xz"
+      },
+      {
+        "dst_name": "pamtmp.conf",
+        "gost12": "4981bdf9c5cdc65c49f5bbbf968231b4f987d6787e669dff09fa72c13aa8b1df",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "pamtmp.conf",
+        "remote_url": null,
+        "sha256": "5631f224e90c4f0459361c2a5b250112e3a91ba849754bb6f67d69d683a2e5ac",
+        "size": 33,
+        "token": "pamtmp.conf",
+        "wanted": "pamtmp.conf"
+      },
+      {
+        "dst_name": "default-faillock.conf",
+        "gost12": "0080a2e838f6a575e3e25872548cf1bf3b0fca4b8276c7165f47d41b2f615f51",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "default-faillock.conf",
+        "remote_url": null,
+        "sha256": "9d490770f5213dc6b92f145a5dec7ce5fc48bc7bbcc84f05051cb8abf513cb90",
+        "size": 85,
+        "token": "default-faillock.conf",
+        "wanted": "default-faillock.conf"
+      },
+      {
+        "dst_name": "macros.pam",
+        "gost12": "b754ca7eac358114ebd6e9c80306cebc4d30f50e2df97ecd95c05cc24471970f",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "macros.pam",
+        "remote_url": "https://src.fedoraproject.org/rpms/pam/raw/rawhide/f/macros.pam",
+        "sha256": "dce65b28145ee3e86acfdd87f2814f03a9197748cc44e6ca278431c07f8922dc",
+        "size": 179,
+        "token": "https://src.fedoraproject.org/rpms/pam/raw/rawhide/f/macros.pam",
+        "wanted": "macros.pam"
+      },
+      {
+        "dst_name": "other",
+        "gost12": "17fc973dc0bd8d73f1a7f1e62d3b3ce7a7ee4da049d4c43acc0ac7731bae870a",
+        "index": 11,
+        "kind": "Source",
+        "pool_path": "other",
+        "remote_url": null,
+        "sha256": "ee2657e2fc078fcbf0254945bec230a197c606b68672804f5f5845df36cf409e",
+        "size": 1172,
+        "token": "other",
+        "wanted": "other"
+      },
+      {
+        "dst_name": "system-account",
+        "gost12": "dc5b337735e12d2ce4dfadf26df7d62a87eec3fdcbffcf45fd83a72cfbfbc4b3",
+        "index": 12,
+        "kind": "Source",
+        "pool_path": "system-account",
+        "remote_url": null,
+        "sha256": "f23d3fd2ea27314b86f091156bd915ecbba7786610fff3322f4d3a30e5fc747a",
+        "size": 593,
+        "token": "system-account",
+        "wanted": "system-account"
+      },
+      {
+        "dst_name": "system-auth",
+        "gost12": "7cabfb4e5a566838c63fd2a0f3b1b2d7aa903deb96ad1dc74465c3aadbfca5f1",
+        "index": 13,
+        "kind": "Source",
+        "pool_path": "system-auth",
+        "remote_url": null,
+        "sha256": "4ccba9fa0358052f4a97f968d6494d4251c7b270c73c4f50929b9cce77b66349",
+        "size": 572,
+        "token": "system-auth",
+        "wanted": "system-auth"
+      },
+      {
+        "dst_name": "system-session",
+        "gost12": "f09edd3364132f110f0bb0959d72e7794d4312891c06b50a63a805f68909889c",
+        "index": 14,
+        "kind": "Source",
+        "pool_path": "system-session",
+        "remote_url": null,
+        "sha256": "108f0cd8191c733e20ab90b15257160e01eb7dd714fd4e437b5707f966a696d2",
+        "size": 638,
+        "token": "system-session",
+        "wanted": "system-session"
+      },
+      {
+        "dst_name": "system-password",
+        "gost12": "c4eb3256fc8103bb6345dc4f3894d4664c01b5c95d2a4db9ce4c4342f3b2a04d",
+        "index": 15,
+        "kind": "Source",
+        "pool_path": "system-password",
+        "remote_url": null,
+        "sha256": "6da7b0baf14c961aac4bcc0425bf1fdb3d45659e2ad87fc8cea4f6d262193cb1",
+        "size": 3635,
+        "token": "system-password",
+        "wanted": "system-password"
+      },
+      {
+        "dst_name": "runuser.pamd",
+        "gost12": "3a8b7c87ef71367ad08b203ad5daf0a9c6afcd3e391b6be1d5c90b1ae78817d5",
+        "index": 16,
+        "kind": "Source",
+        "pool_path": "runuser.pamd",
+        "remote_url": null,
+        "sha256": "ef57085391d4702ef007e15172093646b842af4999e5c5e00b958f0d2c6ffa4e",
+        "size": 206,
+        "token": "runuser.pamd",
+        "wanted": "runuser.pamd"
+      },
+      {
+        "dst_name": "runuser-l.pamd",
+        "gost12": "3a8b7c87ef71367ad08b203ad5daf0a9c6afcd3e391b6be1d5c90b1ae78817d5",
+        "index": 17,
+        "kind": "Source",
+        "pool_path": "runuser-l.pamd",
+        "remote_url": null,
+        "sha256": "ef57085391d4702ef007e15172093646b842af4999e5c5e00b958f0d2c6ffa4e",
+        "size": 206,
+        "token": "runuser-l.pamd",
+        "wanted": "runuser-l.pamd"
+      },
+      {
+        "dst_name": "0001-faillock-add-support-to-print-login-failures.patch",
+        "gost12": "1b0fa70c82c38f3b347c1e9af42d1e67218f1eb3d4c321f855b9ec37cb3a8e79",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "0001-faillock-add-support-to-print-login-failures.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/Linux-PAM/0001-faillock-add-support-to-print-login-failures.patch",
+        "sha256": "1cf0f1fb590a9c0b2bde5746fb9ec27612fc73d87aa4c270a0c91ffd9a9a13d1",
+        "size": 1563,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/Linux-PAM/0001-faillock-add-support-to-print-login-failures.patch",
+        "wanted": "0001-faillock-add-support-to-print-login-failures.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 11,
+    "total": 12
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.7.0-2",
+    "gost12": "7ec67fc5ccb06388d2f6daadb1a7ac4c6a3471c7de279bca4963f0854726ad8c",
+    "license": "BSD-3-Clause OR GPL-2.0-or-later",
+    "name_tag": "Linux-PAM",
+    "preprocessed_sha256": "6babe1a707c0856cbca97c392e86338917bc6e250fbc54e64d2a54949f1c935e",
+    "release": "2",
+    "sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9",
+    "summary": "Linux Pluggable Authentication Modules (PAM)",
+    "url": "https://github.com/linux-pam/linux-pam",
+    "version": "1.7.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "linux-pam/linux-pam"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "raw.githubusercontent.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}

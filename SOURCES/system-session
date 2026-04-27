@@ -1,0 +1,16 @@
+# Конфигурационный файл PAM для /etc/pam.d/system-session
+# Разработчик: ООО "НАЙС СОФТ ГРУПП"
+# ИНН: 5024245440
+# Email: niceos@ncsgp.ru
+# Лицензия: ООО "НАЙС СОФТ ГРУПП" — все права защищены
+
+# Начало конфигурации /etc/pam.d/system-session
+
+# /etc/pam.d/system-session
+session   optional   pam_keyinit.so force revoke
+session   required   pam_limits.so
+session   required   pam_loginuid.so
+session   required   pam_unix.so
+session   optional   pam_systemd.so
+
+# Конец конфигурации /etc/pam.d/system-session
