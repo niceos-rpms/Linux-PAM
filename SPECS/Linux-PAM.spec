@@ -14,7 +14,7 @@ URL:            https://github.com/linux-pam/linux-pam
 Source0:        https://github.com/linux-pam/linux-pam/releases/download/v%{version}/%{name}-%{version}.tar.xz
 Source1:        pamtmp.conf
 Source2:        default-faillock.conf
-Source3:        macros.pam
+Source3:        https://src.fedoraproject.org/rpms/pam/raw/rawhide/f/macros.pam
 Source11:       other
 Source12:       system-account
 Source13:       system-auth
@@ -23,13 +23,13 @@ Source15:       system-password
 Source16:       runuser.pamd
 Source17:       runuser-l.pamd
 
-Patch0:         0001-faillock-add-support-to-print-login-failures.patch
+Patch0:         https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/Linux-PAM/0001-faillock-add-support-to-print-login-failures.patch
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
 Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
-VCS:            https://specs.niceos.ru/rmps/%{name}
+VCS:            https://git.niceos.ru/CORE/specs/src/branch/main/%{name}
 
 %if %{with bootstrap}
 BuildRequires:  libselinux-devel

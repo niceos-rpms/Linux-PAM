@@ -36,11 +36,11 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
   "lock_sha256": "7fdd7a14f5b9812f9e29a2dff058b766fb0245d4249dedcb0840852c98f8bd2c",
   "metadata_format": 2,

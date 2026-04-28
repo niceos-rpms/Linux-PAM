@@ -1,5 +1,8 @@
 {
-  "actions": [],
+  "actions": [
+    "spec_updated",
+    "metadata_written"
+  ],
   "diff": {
     "package": "Linux-PAM",
     "package_fields": {
@@ -52,9 +55,9 @@
       ]
     },
     "spec": {
-      "changed_vs_dst": false,
+      "changed_vs_dst": true,
       "changed_vs_lock": false,
-      "dst_sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9",
+      "dst_sha256": "f6abf47c64ed7d97199be7c06211da5ca8b8421c953508f7a82485b2ab3ad30d",
       "exists_in_core": true,
       "new_sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9",
       "old_lock_sha256": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9"
@@ -70,5 +73,5 @@
   },
   "mode": "update",
   "package": "Linux-PAM",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T134426Z"
 }
