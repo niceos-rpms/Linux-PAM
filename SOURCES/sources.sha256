@@ -1,5 +1,5 @@
 1cf0f1fb590a9c0b2bde5746fb9ec27612fc73d87aa4c270a0c91ffd9a9a13d1  0001-faillock-add-support-to-print-login-failures.patch
-57dcd7a6b966ecd5bbd95e1d11173734691e16b68692fa59661cdae9b13b1697  Linux-PAM-1.7.0.tar.xz
+3d86b6383fb5fd9eb9578d2cd47d92801191f4bf3f9bc61419bfefc8aa1e531a  Linux-PAM-1.7.2.tar.xz
 9d490770f5213dc6b92f145a5dec7ce5fc48bc7bbcc84f05051cb8abf513cb90  default-faillock.conf
 dce65b28145ee3e86acfdd87f2814f03a9197748cc44e6ca278431c07f8922dc  macros.pam
 ee2657e2fc078fcbf0254945bec230a197c606b68672804f5f5845df36cf409e  other

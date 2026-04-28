@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.7.0-2"
+          "value": "1.7.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9"
+          "value": "15fd8b822348e1e8892d81016c2daa74c9729484b5172c8c885f46a2148f0b7a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "7fdd7a14f5b9812f9e29a2dff058b766fb0245d4249dedcb0840852c98f8bd2c"
+          "value": "60d619c57b40cf6a0d6856374bcdef2f3d4e24552b6648cb21cd5bc11b3af820"
         }
       ],
-      "purl": "pkg:rpm/Linux-PAM@1.7.0-2",
+      "purl": "pkg:rpm/Linux-PAM@1.7.2-1",
       "type": "library",
-      "version": "1.7.0-2"
+      "version": "1.7.2-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "57dcd7a6b966ecd5bbd95e1d11173734691e16b68692fa59661cdae9b13b1697"
+          "content": "3d86b6383fb5fd9eb9578d2cd47d92801191f4bf3f9bc61419bfefc8aa1e531a"
         }
       ],
-      "name": "Linux-PAM-1.7.0.tar.xz",
+      "name": "Linux-PAM-1.7.2.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/linux-pam/linux-pam/releases/download/v1.7.0/Linux-PAM-1.7.0.tar.xz"
+          "value": "https://github.com/linux-pam/linux-pam/releases/download/v1.7.2/Linux-PAM-1.7.2.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "Linux-PAM-1.7.0.tar.xz"
+          "value": "Linux-PAM-1.7.2.tar.xz"
         }
       ],
       "type": "file"
@@ -398,20 +398,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.7.0-2"
+          "value": "1.7.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b5e17b02ec99b7b79ee9c90caf25ae612e4d90726a1622a04ace46f17a97fbf9"
+          "value": "15fd8b822348e1e8892d81016c2daa74c9729484b5172c8c885f46a2148f0b7a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "7fdd7a14f5b9812f9e29a2dff058b766fb0245d4249dedcb0840852c98f8bd2c"
+          "value": "60d619c57b40cf6a0d6856374bcdef2f3d4e24552b6648cb21cd5bc11b3af820"
         }
       ],
-      "purl": "pkg:rpm/Linux-PAM@1.7.0-2",
+      "purl": "pkg:rpm/Linux-PAM@1.7.2-1",
       "type": "library",
-      "version": "1.7.0-2"
+      "version": "1.7.2-1"
     },
     "tools": [
       {
