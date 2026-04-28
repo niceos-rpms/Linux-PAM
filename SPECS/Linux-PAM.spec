@@ -3,8 +3,8 @@
 %bcond_without  man
 
 Name:           Linux-PAM
-Version:        1.7.0
-Release:        2%{?dist}
+Version:        1.7.2
+Release:        1%{?dist}
 Summary:        Linux Pluggable Authentication Modules (PAM)
 Summary(ru):    Модули аутентификации и управления учетными записями для Linux (PAM)
 
@@ -161,8 +161,7 @@ EOF
 %defattr(-,root,root)
 %dir %{_sysconfdir}/security
 %config(noreplace) %{_sysconfdir}/security/*.conf
-%attr(755,root,root) %config(noreplace) %{_sysconfdir}/security/namespace.init
-%config(noreplace) %{_sysconfdir}/environment
+%{_datadir}/pam/*
 %config(noreplace) %{_sysconfdir}/pam.d/*
 %{_sbindir}/*
 %{_libdir}/security/*
@@ -192,6 +191,11 @@ EOF
 %endif
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 1.7.2-1
+- EN: - Upgraded to Linux-PAM 1.7.2 with security hardening, stack overflow fixes in pam_access, and enhanced diagnostics in pam_env.
+- RU: - Обновлен до Linux-PAM 1.7.2 с усилением безопасности, исправлением переполнения стека в pam_access и улучшенной диагностикой в pam_env.
+
+
 * Mon Mar 02 2026 NiceOS Team <niceos@ncsgp.ru> - 1.7.0-2
 - Fixes
 * Tue Jan 07 2025 NiceOS Team <niceos@ncsgp.ru> - 1.7.0-1
