@@ -161,8 +161,7 @@ EOF
 %defattr(-,root,root)
 %dir %{_sysconfdir}/security
 %config(noreplace) %{_sysconfdir}/security/*.conf
-# %attr(755,root,root) %config(noreplace) %{_sysconfdir}/security/namespace.init
-# %config(noreplace) %{_sysconfdir}/environment
+%{_datadir}/pam/*
 %config(noreplace) %{_sysconfdir}/pam.d/*
 %{_sbindir}/*
 %{_libdir}/security/*
